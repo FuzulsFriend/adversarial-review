@@ -140,6 +140,7 @@ Or summon it: *"adversarial-review this"*, *"review this like you are trying to 
 | Path | What it is |
 |---|---|
 | [`skill/SKILL.md`](skill/SKILL.md) | The skill: frontmatter, the iron rule, five axes, solo versus fan-out, output format, severity definitions, the loop. |
+| [`skill/references/LESSONS.md`](skill/references/LESSONS.md) | Lessons log: missed defects, rejected false positives and wasted steps get folded back into the skill. |
 | [`skill/evals/evals.json`](skill/evals/evals.json) | Three eval prompts with planted flaws (a spec with a contradiction, a plan with a use-after-delete, a triage question). |
 | [`skill/evals/benchmark.md`](skill/evals/benchmark.md) | One head-to-head run against a plain review. |
 | [`examples/sample-review.md`](examples/sample-review.md) | A full synthetic review. |
