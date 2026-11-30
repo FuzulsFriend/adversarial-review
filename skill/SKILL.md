@@ -102,3 +102,14 @@ Track convergence honestly: "pass 1: 4 blockers -> pass 2: 2 majors -> pass 3: 1
 - Do NOT manufacture filler findings to look thorough. If a pass is genuinely clean, say so and give SHIP IT.
 - Tempted to say "looks good"? Look harder first - find the holes, then decide.
 - Sweep all five axes before the verdict; do not stop at the first issue.
+
+## Improving this skill
+
+This skill gets better from real work through a lessons log, `references/LESSONS.md` (next to this file; create it from the template below if it is missing). A lesson is a missed defect (something a later review or reality found that this pass did not), a false positive the user rejected, or a review step that wasted time.
+
+- **Log it the same turn.** Add ONE line under `## Pending`: `- <YYYY-MM-DD HH:MM> [<first 8 chars of the session id>] <what happened> -> <the rule change>`. Quote the user's words when they gave them. Generalize; no rule for one incident only.
+- **Fold at 3.** When Pending reaches 3 lines (from any session), the next thing you do is fold them into this skill: edit the text (and scripts, with their tests), add a dated line to `references/CHANGELOG.md`, and move the 3 lines under `## Folded` with the date. Then carry on.
+- **Fold before a compaction or a handover, even with 1 or 2 lines.** Before the context is compacted or work passes to a successor session, fold every Pending line this session logged.
+- A change the user asks for directly is made at once, not queued.
+
+Template for `references/LESSONS.md`: a header line, `## Pending`, `## Folded`.
